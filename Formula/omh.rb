@@ -7,9 +7,9 @@ class Omh < Formula
 
   desc "Hermes-native workflow skills and maintenance CLI"
   homepage "https://omher.app/"
-  url "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.0/oh_my_hermes-7.0.0-py3-none-any.whl"
-  version "7.0.0"
-  sha256 "5a30ea1366a94951357f2acfa92bdb45c47be46fc5e1da21c6bc9176aafb037a"
+  url "https://github.com/rlaope/oh-my-hermes/releases/download/v7.0.2/oh_my_hermes-7.0.2-py3-none-any.whl"
+  version "7.0.2"
+  sha256 "b24ab1d629dbb43effc0e15eff1546b686e04fd974a4512f9f3272a3d7f86ed4"
   license "MIT"
 
   depends_on "python@3.14"
